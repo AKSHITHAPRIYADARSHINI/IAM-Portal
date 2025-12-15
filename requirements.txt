@@ -1,0 +1,17 @@
+Go Dependencies:
+- github.com/mattn/go-sqlite3
+
+C/C++ Libraries:
+- sqlite3 (libsqlite3-dev)
+
+System Requirements:
+- Go 1.16+
+- GCC/G++ compiler
+- SQLite3
+
+Installation:
+Ubuntu/Debian:
+sudo apt-get install golang-go gcc g++ sqlite3 libsqlite3-dev
+
+macOS:
+brew install go gcc sqlite3
